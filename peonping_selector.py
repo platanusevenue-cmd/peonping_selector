@@ -183,6 +183,8 @@ def set_active_pack(name: str):
             pass
     cfg["active_pack"] = name
     cfg.pop("default_pack", None)
+    if "enabled" not in cfg:
+        cfg["enabled"] = True
     CONFIG_FILE.write_text(json.dumps(cfg, indent=4, ensure_ascii=False), encoding="utf-8")
 
 
