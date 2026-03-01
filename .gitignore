@@ -1,0 +1,21 @@
+# PyInstaller build cache
+build/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime cache
+.registry_cache.json
+
+# Temporary / intermediate files
+favicon_full.ico
+
+# Old build (superseded by KOR/ENG versions)
+dist/PeonPing_Selector.exe
+
+# Source archive (not needed in version control)
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
